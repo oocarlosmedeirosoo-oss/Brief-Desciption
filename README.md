@@ -1,19 +1,30 @@
-<div style="text-align: center;">
-  <h1 id="typewriter" style="font-size: 1.8rem; font-weight: bold; background: linear-gradient(90deg, #3776ab, #ffd343); -webkit-background-clip: text; -webkit-text-fill-color: transparent; color: #3776ab; white-space: nowrap; overflow: hidden; border-right: 4px solid #3776ab; animation: typing 3s steps(30, end) forwards, blink 0.75s step-end infinite; display: inline-block; width: 0; margin: 0 auto; margin-top: 20px;">
-    Hello World, I'm Carlos Medeiros! 👋
-  </h1>
-  <style>
-    @keyframes typing {
-      from { width: 0; }
-      to { width: 100%; }
-    }
-    @keyframes blink {
-      from, to { border-color: transparent; }
-      50% { border-color: #3776ab; }
-    }
-    /* Ajuste para telas menores */
-    @media (max-width: 600px) {
-      #typewriter { font-size: 1.2rem; }
-    }
-  </style>
-</div>
+# Hello World, I'm Carlos Medeiros! 👋
+
+From "zero coding knowledge" to a student at **42 Lisboa**. My programming journey began with the rigor of **C**, but I am currently building my path within the **Python** ecosystem.
+
+### 🚀 What I'm up to right now
+- 🐍 **Focusing on Python:** I'm currently conducting self-directed studies and research to launch a robust personal project.
+- 💡 **Constant Evolution:** Transitioning from low-level logic (C) to the versatility of modern development with Python.
+- 🛠️ **Self-taught:** I'm a firm believer in hands-on learning and exploring new libraries and frameworks.
+
+### 🛠️ Toolbox
+| Category | Tools |
+| :--- | :--- |
+| **Languages** | `Python`, `C`|
+| **DevOps & Tools** |`Git`, `Shell (Bash/Zsh)`, `Makefiles` |
+| **Environment** | `Linux (Ubuntu)`, `VS Code`, `Vim` |
+
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=git,c,py,vscode,bash,github,vim,linux,md" />
+  </a>
+</p>
+ 
+### 📺 Beyond the code
+- ⛩️ **Anime Enthusiast:** When I'm not debugging, I'm probably watching some anime to unwind.
+- 🎮 **Ex-Gamer:** I've temporarily swapped the controller for the keyboard. Immersion in programming has become my new "main game."
+
+### 📫 Get in touch
+- 📧 **Email:** ocoarlosmedeirosoo@gmail.com
+---
+*“Trust the process.”*
