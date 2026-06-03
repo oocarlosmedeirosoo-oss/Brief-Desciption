@@ -21,7 +21,7 @@ From "zero coding knowledge" to a student at **42 Lisboa**. My programming journ
 <p align="center">
   <a href="https://github.com/oocarlosmedeirosoo-oss">
     <img src="https://komarev.com/ghpvc/?username=oocarlosmedeirosoo-oss&label=Profile%20views&color=0e75b6&style=flat" alt="dd-monteiro profile views" />
-</p>
+  </a>
 </p>
  
 ### 📺 Beyond the code
